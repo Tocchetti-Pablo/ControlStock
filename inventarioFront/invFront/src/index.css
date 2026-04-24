@@ -1,0 +1,41 @@
+/* FRONT — index.css (limpio para trabajar con Bootstrap) */
+
+/* Tipografía base */
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  /* Forzamos esquema claro (Bootstrap) */
+  color-scheme: light;
+}
+
+/* Fondo claro global */
+html, body, #root {
+  height: 100%;
+  background-color: #f8f9fa; /* bg-light */
+}
+
+/* Reset que interfería con el layout: quitamos el centrado forzado */
+body {
+  margin: 0;
+  display: block;      /* antes: flex */
+  min-width: 0;        /* antes: 320px */
+  min-height: auto;    /* antes: 100vh */
+}
+
+/* Enlaces: dejá que Bootstrap maneje colores.
+   Si querés un hover sutil, usá esto sin pisar .nav-link */
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* No pisar los botones de Bootstrap */
+button { font-family: inherit; }
+
+/* (Opcional) patrón de puntos suave en el fondo */
+@media (prefers-color-scheme: light) {
+  body {
+    background-image: radial-gradient(rgba(0,0,0,.03) 1px, transparent 1px);
+    background-size: 18px 18px;
+  }
+}
