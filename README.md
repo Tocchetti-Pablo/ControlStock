@@ -1,4 +1,4 @@
-### Sistema de Gestión de Stock - Fábrica de Colchones
+### Control de Stock de Insumo - Fábrica de Colchones
 Esta solución integral permite gestionar el ciclo de vida de los insumos en una planta industrial, desde la relación con proveedores hasta el consumo interno en la línea de producción. El sistema está construido sobre una arquitectura moderna con un Backend (API REST) y un Frontend (SPA) totalmente independientes.
 
 Arquitectura del Proyecto
